@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: facto
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/factodb
+    username: facto_user
+    password: facto_pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.uis.facto: DEBUG
+    org.hibernate.SQL: DEBUG
